@@ -1,0 +1,153 @@
+export default function MusicServicesWebsite() {
+  const services = [
+    {
+      title: 'Mix & Master',
+      text: 'Dein Track bekommt einen klaren, druckvollen und professionellen Sound für nur 100 €.',
+    },
+    {
+      title: 'Beats',
+      text: 'Individuelle Beats mit eigenem Charakter – exklusiv und direkt auf deinen Style abgestimmt für 100 €.',
+    },
+    {
+      title: 'Songwriting',
+      text: 'Hooks, Texte und Songideen mit Wiedererkennungswert – kreativ, präzise und für 100 € pro Auftrag.',
+    },
+  ]
+
+  const steps = [
+    'Du schickst mir deine Idee, Referenzen, Stems oder deinen gewünschten Vibe.',
+    'Ich produziere deinen Mix, Master, Beat oder Songwriting-Part professionell aus.',
+    'Du bekommst dein fertiges Ergebnis für 100 € – sauber, modern und ready für den nächsten Schritt.',
+  ]
+
+  return (
+    <div className="min-h-screen bg-neutral-950 text-white">
+      <section className="relative overflow-hidden">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(255,255,255,0.12),transparent_30%),radial-gradient(circle_at_left,rgba(168,85,247,0.18),transparent_35%)]" />
+        <div className="relative mx-auto max-w-6xl px-6 py-24 md:py-32">
+          <div className="grid gap-12 md:grid-cols-2 md:items-center">
+            <div>
+              <p className="mb-4 inline-flex rounded-full border border-white/15 bg-white/5 px-4 py-1 text-sm text-white/80">
+                prodbyohi
+              </p>
+              <h1 className="max-w-2xl text-4xl font-semibold leading-tight md:text-6xl">
+                prodbyohi – Mix, Master, Beats & Songwriting
+              </h1>
+              <p className="mt-6 max-w-xl text-base leading-7 text-white/70 md:text-lg">
+                Professionelle Services für Artists: Mix, Master, Beats und Songwriting – klar, direkt und auf Release-Niveau.
+              </p>
+              <div className="mt-8 flex flex-wrap gap-4">
+                <a
+                  href="#kontakt"
+                  className="rounded-2xl bg-white px-6 py-3 text-sm font-medium text-neutral-950 shadow-lg transition hover:scale-[1.02]"
+                >
+                  Jetzt anfragen
+                </a>
+                <a
+                  href="#services"
+                  className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 text-sm font-medium text-white transition hover:bg-white/10"
+                >
+                  Leistungen ansehen
+                </a>
+              </div>
+            </div>
+
+            <div className="grid gap-4">
+              <div className="rounded-3xl border border-white/10 bg-white/5 p-6 shadow-2xl backdrop-blur">
+                <p className="text-sm text-white/50">Fokus</p>
+                <p className="mt-2 text-2xl font-semibold">Alles für 100 €</p>
+                <p className="mt-3 text-sm leading-6 text-white/70">
+                  Einheitlicher Preis für Mix, Master, Beats und Songwriting: 100 € pro Service.
+                </p>
+              </div>
+              <div className="grid gap-4 sm:grid-cols-2">
+                <div className="rounded-3xl border border-white/10 bg-white/5 p-6">
+                  <p className="text-3xl font-semibold">100 €</p>
+                  <p className="mt-2 text-sm text-white/65">Transparenter Preis pro Service</p>
+                </div>
+                <div className="rounded-3xl border border-white/10 bg-white/5 p-6">
+                  <p className="text-3xl font-semibold">prodbyohi</p>
+                  <p className="mt-2 text-sm text-white/65">Dein Sound, sauber umgesetzt</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" className="mx-auto max-w-6xl px-6 py-20">
+        <div className="mb-10 max-w-2xl">
+          <p className="text-sm uppercase tracking-[0.2em] text-white/45">Services</p>
+          <h2 className="mt-3 text-3xl font-semibold md:text-4xl">Was ich anbiete</h2>
+        </div>
+        <div className="grid gap-6 md:grid-cols-3">
+          {services.map((service) => (
+            <div
+              key={service.title}
+              className="rounded-3xl border border-white/10 bg-white/[0.04] p-7 shadow-xl transition hover:-translate-y-1 hover:bg-white/[0.06]"
+            >
+              <h3 className="text-2xl font-semibold">{service.title}</h3>
+              <p className="mt-4 text-sm leading-7 text-white/70">{service.text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="border-y border-white/10 bg-white/[0.03]">
+        <div className="mx-auto grid max-w-6xl gap-10 px-6 py-20 md:grid-cols-2">
+          <div>
+            <p className="text-sm uppercase tracking-[0.2em] text-white/45">Ablauf</p>
+            <h2 className="mt-3 text-3xl font-semibold md:text-4xl">So läuft die Zusammenarbeit</h2>
+          </div>
+          <div className="space-y-4">
+            {steps.map((step, index) => (
+              <div key={step} className="rounded-3xl border border-white/10 bg-neutral-900 p-5">
+                <p className="text-sm text-white/40">Schritt {index + 1}</p>
+                <p className="mt-2 text-base text-white/80">{step}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-6 py-20">
+        <div className="rounded-[2rem] border border-white/10 bg-gradient-to-br from-white/10 to-white/[0.03] p-8 md:p-12">
+          <div className="grid gap-8 md:grid-cols-2 md:items-center">
+            <div>
+              <p className="text-sm uppercase tracking-[0.2em] text-white/45">Warum ich?</p>
+              <h2 className="mt-3 text-3xl font-semibold md:text-4xl">Direkt, fair und auf deinen Sound abgestimmt</h2>
+            </div>
+            <div className="space-y-4 text-white/75">
+              <p>Ob Mix, Master, Beat oder Songwriting – bei prodbyohi bekommst du klare Qualität zu einem festen Preis von 100 €.</p>
+              <p>Kein Standard, kein unnötiger Aufwand – nur starker Sound, der zu dir als Artist passt.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="kontakt" className="mx-auto max-w-4xl px-6 pb-24">
+        <div className="rounded-[2rem] border border-white/10 bg-white/[0.04] p-8 text-center shadow-2xl md:p-12">
+          <p className="text-sm uppercase tracking-[0.2em] text-white/45">Kontakt</p>
+          <h2 className="mt-3 text-3xl font-semibold md:text-5xl">Starte jetzt mit prodbyohi</h2>
+          <p className="mx-auto mt-5 max-w-2xl text-white/70">
+            Schreib mir für Mix, Master, Beats oder Songwriting. Jeder Service kostet 100 €.
+          </p>
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-4">
+            <a
+              href="mailto:prodbyohi@email.com"
+              className="rounded-2xl bg-white px-6 py-3 text-sm font-medium text-neutral-950 transition hover:scale-[1.02]"
+            >
+              E-Mail senden
+            </a>
+            <a
+              href="https://instagram.com/prodbyohi"
+              className="rounded-2xl border border-white/15 bg-white/5 px-6 py-3 text-sm font-medium text-white transition hover:bg-white/10"
+            >
+              Instagram
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+  )
+}
